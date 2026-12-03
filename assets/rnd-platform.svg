@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="780" viewBox="0 0 1040 780" fill="none">
+<defs>
+  <linearGradient id="platform-bg" x1="55" y1="70" x2="925" y2="670" gradientUnits="userSpaceOnUse"><stop stop-color="#493570"/><stop offset="1" stop-color="#211A2D"/></linearGradient>
+  <linearGradient id="platform-active" x1="78" y1="423" x2="452" y2="641" gradientUnits="userSpaceOnUse"><stop stop-color="#E9DEF9"/><stop offset="1" stop-color="#FBF8FE"/></linearGradient>
+  <filter id="platform-shadow" x="0" y="0" width="1040" height="780" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB"><feDropShadow dx="0" dy="16" stdDeviation="20" flood-color="#000" flood-opacity=".27"/></filter>
+  <clipPath id="platform-screen"><rect x="28" y="54" width="900" height="610" rx="13"/></clipPath>
+</defs><g font-family="Arial, sans-serif"><g filter="url(#platform-shadow)">
+<rect x="15" y="14" width="926" height="664" rx="24" fill="#211C29" stroke="#655675"/>
+<circle cx="39" cy="35" r="3" fill="#8B789C"/>
+<circle cx="51" cy="35" r="3" fill="#8B789C"/>
+<circle cx="63" cy="35" r="3" fill="#8B789C"/>
+<rect x="88" y="28" width="156" height="14" rx="7" fill="#30263D"/>
+<g clip-path="url(#platform-screen)">
+<rect x="28" y="54" width="900" height="610" rx="0" fill="url(#platform-bg)"/>
+<path d="m405 139 192-85h331v175L724 388Z" fill="#BAA3EE" fill-opacity=".055"/><path d="m648 54 162 305 118-72V54Z" fill="#BAA3EE" fill-opacity=".045"/>
+<rect x="28" y="54" width="900" height="57" rx="0" fill="#241B32"/>
+<text x="57" y="88" font-size="17" fill="#FBF7FF" font-weight="700" text-anchor="start">Платформа развития</text>
+<text x="398" y="88" font-size="13" fill="#FBF7FF" font-weight="400" text-anchor="start">Этапы</text>
+<text x="477" y="88" font-size="13" fill="#C3B4D0" font-weight="400" text-anchor="start">Результаты</text>
+<text x="588" y="88" font-size="13" fill="#C3B4D0" font-weight="400" text-anchor="start">Помощь</text>
+<text x="791" y="87" font-size="12" fill="#D5C7DF" font-weight="400" text-anchor="end">Участник</text>
+<circle cx="862" cy="82" r="14" fill="#594471"/>
+<text x="862" y="87" font-size="12" fill="#FBF7FF" font-weight="400" text-anchor="middle">У</text>
+<rect x="28" y="111" width="900" height="27" rx="0" fill="#342744"/>
+<text x="57" y="129" font-size="10" fill="#E1D5ED" font-weight="400" text-anchor="start">Личный кабинет</text>
+<text x="891" y="129" font-size="10" fill="#E1D5ED" font-weight="400" text-anchor="end">Обучение и практика</text>
+<text x="65" y="185" font-size="29" fill="#FBF7FF" font-weight="700" text-anchor="start">Мой прогресс</text>
+<text x="65" y="212" font-size="13" fill="#D6C5E5" font-weight="400" text-anchor="start">Продолжайте обучение и переходите к новым этапам</text>
+<rect x="656" y="157" width="115" height="80" rx="13" fill="#B49ADD"/>
+<text x="675" y="192" font-size="26" fill="#38234E" font-weight="700" text-anchor="start">2 из 4</text>
+<text x="675" y="215" font-size="11" fill="#493062" font-weight="400" text-anchor="start">этапов пройдено</text>
+<rect x="783" y="157" width="115" height="80" rx="13" fill="#5B4280"/>
+<text x="802" y="191" font-size="25" fill="#FBF7FF" font-weight="700" text-anchor="start">50%</text>
+<text x="802" y="215" font-size="11" fill="#DECEEE" font-weight="400" text-anchor="start">общий прогресс</text>
+<rect x="53" y="260" width="850" height="382" rx="21" fill="#F7F4FA"/>
+<text x="77" y="292" font-size="17" fill="#32263F" font-weight="700" text-anchor="start">Дополнительные задания</text>
+<text x="77" y="312" font-size="11" fill="#8B7A99" font-weight="400" text-anchor="start">Практикуйтесь и закрепляйте полученные знания</text>
+<rect x="77" y="326" width="190" height="67" rx="10" fill="#EDE7F5"/>
+<text x="90" y="350" font-size="12" fill="#3D2C4A" font-weight="700" text-anchor="start">Алгоритмы</text>
+<text x="90" y="376" font-size="10" fill="#887299" font-weight="400" text-anchor="start">Задание выполнено</text>
+<circle cx="245" cy="347" r="9" fill="#E0D2F4"/><path d="m241 347 3 3 5-6" stroke="#6D4F9C" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="277" y="326" width="190" height="67" rx="10" fill="#EDE7F5"/>
+<text x="290" y="350" font-size="12" fill="#3D2C4A" font-weight="700" text-anchor="start">Работа с данными</text>
+<text x="290" y="376" font-size="10" fill="#887299" font-weight="400" text-anchor="start">Задание выполнено</text>
+<circle cx="445" cy="347" r="9" fill="#E0D2F4"/><path d="m441 347 3 3 5-6" stroke="#6D4F9C" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="477" y="326" width="190" height="67" rx="10" fill="#FFF" stroke="#E4DDEB"/>
+<text x="490" y="350" font-size="12" fill="#3D2C4A" font-weight="700" text-anchor="start">Разработка</text>
+<text x="490" y="376" font-size="10" fill="#887299" font-weight="400" text-anchor="start">Доступно</text>
+<path d="M640 371h11m-4-4 4 4-4 4" stroke="#887299" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="677" y="326" width="202" height="67" rx="10" fill="#FFF" stroke="#E4DDEB"/>
+<text x="690" y="350" font-size="12" fill="#3D2C4A" font-weight="700" text-anchor="start">Практика</text>
+<text x="690" y="376" font-size="10" fill="#887299" font-weight="400" text-anchor="start">Доступно</text>
+<path d="M840 371h11m-4-4 4 4-4 4" stroke="#887299" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="77" y="428" font-size="17" fill="#32263F" font-weight="700" text-anchor="start">Этапы</text>
+<rect x="77" y="445" width="345" height="174" rx="12" fill="url(#platform-active)" stroke="#B7A1E7"/>
+<rect x="94" y="462" width="87" height="20" rx="10" fill="#E3D5F5"/>
+<text x="137.5" y="476" font-size="10" fill="#704FA0" font-weight="400" text-anchor="middle">Завершено</text>
+<circle cx="392" cy="472" r="9" fill="#E0D2F4"/><path d="m388 472 3 3 5-6" stroke="#6D4F9C" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="94" y="511" font-size="18" fill="#49315F" font-weight="700" text-anchor="start">Образовательный этап</text>
+<text x="94" y="533" font-size="11" fill="#866D9C" font-weight="400" text-anchor="start">Материалы изучены, задания выполнены</text>
+<rect x="94" y="553" width="150" height="24" rx="12" fill="#FDFBFF"/>
+<text x="106" y="569" font-size="10" fill="#735C85" font-weight="400" text-anchor="start">Основы алгоритмов</text>
+<rect x="252" y="553" width="153" height="24" rx="12" fill="#FDFBFF"/>
+<text x="264" y="569" font-size="10" fill="#735C85" font-weight="400" text-anchor="start">Работа с данными</text>
+<rect x="94" y="584" width="150" height="24" rx="12" fill="#FDFBFF"/>
+<text x="106" y="600" font-size="10" fill="#735C85" font-weight="400" text-anchor="start">Разработка систем</text>
+<rect x="252" y="584" width="153" height="24" rx="12" fill="#FDFBFF"/>
+<text x="264" y="600" font-size="10" fill="#735C85" font-weight="400" text-anchor="start">Командная работа</text>
+<rect x="434" y="445" width="140" height="174" rx="12" fill="#FFF" stroke="#E4DDEB"/>
+<rect x="447" y="462" width="87" height="20" rx="10" fill="#E3D5F5"/>
+<text x="490.5" y="476" font-size="10" fill="#704FA0" font-weight="400" text-anchor="middle">Завершено</text>
+<text x="447" y="524" font-size="13" fill="#483354" font-weight="700" text-anchor="start">Тестирование</text>
+<text x="447" y="545" font-size="10" fill="#93829F" font-weight="400" text-anchor="start">Проверка знаний</text>
+<path d="M448 586h101" stroke="#E7DFF0" stroke-width="5" stroke-linecap="round"/>
+<path d="M448 586h101" stroke="#AB91DF" stroke-width="5" stroke-linecap="round"/>
+<rect x="586" y="445" width="140" height="174" rx="12" fill="#FFF" stroke="#E4DDEB"/>
+<rect x="599" y="462" width="87" height="20" rx="10" fill="#E3D5F5"/>
+<text x="642.5" y="476" font-size="10" fill="#704FA0" font-weight="400" text-anchor="middle">Продолжить</text>
+<text x="599" y="524" font-size="13" fill="#483354" font-weight="700" text-anchor="start">Проектный этап</text>
+<text x="599" y="545" font-size="10" fill="#93829F" font-weight="400" text-anchor="start">Практическая задача</text>
+<path d="M600 586h101" stroke="#E7DFF0" stroke-width="5" stroke-linecap="round"/>
+<path d="M600 586h36" stroke="#AB91DF" stroke-width="5" stroke-linecap="round"/>
+<rect x="738" y="445" width="141" height="174" rx="12" fill="#F0EBF5" stroke="#E4DDEB"/>
+<rect x="751" y="462" width="87" height="20" rx="10" fill="#E5DDED"/>
+<text x="794.5" y="476" font-size="10" fill="#93829F" font-weight="400" text-anchor="middle">Следующий</text>
+<text x="751" y="524" font-size="13" fill="#897594" font-weight="700" text-anchor="start">Финал</text>
+<text x="751" y="545" font-size="10" fill="#93829F" font-weight="400" text-anchor="start">Подведение итогов</text>
+<path d="M752 586h101" stroke="#E7DFF0" stroke-width="5" stroke-linecap="round"/>
+</g></g><g filter="url(#platform-shadow)">
+<rect x="793" y="329" width="222" height="420" rx="29" fill="#211C29" stroke="#526A90"/>
+<rect x="801" y="337" width="206" height="404" rx="23" fill="#F7F4FA"/>
+<path d="M824 337h160a23 23 0 0 1 23 23v72H801v-72a23 23 0 0 1 23-23Z" fill="#50376D"/>
+<rect x="877" y="346" width="54" height="4" rx="2" fill="#8B749F"/>
+<text x="818" y="380" font-size="12" fill="#FBF7FF" font-weight="700" text-anchor="start">Личный кабинет</text>
+<path d="M976 373h13m-13 4h13m-13 4h13" stroke="#E0D4ED" stroke-width="1.3" stroke-linecap="round"/>
+<text x="818" y="412" font-size="10" fill="#D6C5E5" font-weight="400" text-anchor="start">Мой прогресс</text>
+<text x="990" y="412" font-size="12" fill="#FBF7FF" font-weight="700" text-anchor="end">50%</text>
+<rect x="818" y="422" width="172" height="4" rx="2" fill="#70538B"/>
+<rect x="818" y="422" width="86" height="4" rx="2" fill="#BFA5F0"/>
+<text x="818" y="459" font-size="16" fill="#483354" font-weight="700" text-anchor="start">Этапы</text>
+<rect x="815" y="474" width="178" height="67" rx="11" fill="#ECE5F5" stroke="#CFBCE5"/>
+<text x="828" y="499" font-size="12" fill="#483354" font-weight="700" text-anchor="start">Обучение</text>
+<text x="828" y="523" font-size="10" fill="#8D75A1" font-weight="400" text-anchor="start">Завершено</text>
+<circle cx="974" cy="494" r="9" fill="#E0D2F4"/><path d="m970 494 3 3 5-6" stroke="#6D4F9C" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="815" y="550" width="178" height="67" rx="11" fill="#FFF" stroke="#E6DFEE"/>
+<text x="828" y="575" font-size="12" fill="#483354" font-weight="700" text-anchor="start">Тестирование</text>
+<text x="828" y="599" font-size="10" fill="#8D75A1" font-weight="400" text-anchor="start">Завершено</text>
+<circle cx="974" cy="570" r="9" fill="#E0D2F4"/><path d="m970 570 3 3 5-6" stroke="#6D4F9C" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="815" y="626" width="178" height="79" rx="11" fill="#FFF" stroke="#CFBCE5"/>
+<text x="828" y="651" font-size="12" fill="#483354" font-weight="700" text-anchor="start">Проектный этап</text>
+<text x="828" y="675" font-size="10" fill="#8D75A1" font-weight="400" text-anchor="start">Продолжить</text>
+<path d="M971 673h10m-4-4 4 4-4 4" stroke="#8D6BA6" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="879" y="726" width="50" height="3" rx="1.5" fill="#D8CFDF"/>
+</g></g></svg>
